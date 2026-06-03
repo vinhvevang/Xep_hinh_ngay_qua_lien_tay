@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Tetris",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/game_xep_hinh/tetris.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/game_xep_hinh",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "D:/MINGW/mingw64/bin/gdb.exe",
+      "preLaunchTask": "build tetris (mingw)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build tetris (mingw)",
+			"type": "shell",
+			"command": "D:\\MINGW\\mingw64\\bin\\g++.exe",
+			"args": [
+				"-std=c++14",
+				"-I",
+				"D:\\raylib\\raylib-5.0_win64_mingw-w64\\include",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\block.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\blocks.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\colors.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\game.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\grid.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\main.cpp",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\src\\position.cpp",
+				"-L",
+				"D:\\raylib\\raylib-5.0_win64_mingw-w64\\lib",
+				"-lraylib",
+				"-lopengl32",
+				"-lgdi32",
+				"-lwinmm",
+				"-o",
+				"D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\tetris.exe"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "run tetris",
+			"type": "shell",
+			"command": "D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh\\tetris.exe",
+			"options": {
+				"cwd": "D:\\Downloads\\GAME_XEP_HINH\\game_xep_hinh"
+			},
+			"dependsOn": "build tetris (mingw)",
+			"isBackground": false,
+			"group": "test"
+		}
+	]
+}
